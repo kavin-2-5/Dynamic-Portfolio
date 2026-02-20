@@ -1,0 +1,14 @@
+# typical gitignore for web apps
+package-lock.json
+dist
+node_modules
+.DS_Store
+.env
+.node_modules
+
+# local TypeScript build info
+tsconfig.tsbuildinfo
+
+# local editor / build artifacts
+.vscode/
+dist/

@@ -1,0 +1,11 @@
+# typical gitignore for web apps
+node_modules/
+.env
+package-lock.json
+.DS_Store
+npm-debug.log
+*.log
+coverage/
+.vscode/
+dist/
+build/
